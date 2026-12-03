@@ -8,7 +8,7 @@ require (
 	github.com/awesome-gocui/gocui v1.1.0
 	github.com/awesome-gocui/keybinding v1.0.1-0.20211011072933-86029037a63f
 	github.com/cespare/xxhash/v2 v2.3.0
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/containerd/errdefs v1.0.0
 	github.com/docker/cli v29.10.1+incompatible
 	github.com/dustin/go-humanize v1.1.0
