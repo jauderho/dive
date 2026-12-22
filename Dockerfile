@@ -1,4 +1,4 @@
-FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS docker-cli
+FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS docker-cli
 
 ARG DOCKER_CLI_VERSION=${DOCKER_CLI_VERSION}
 # curl is used instead of busybox wget because busybox wget cannot be told to refuse a
@@ -10,7 +10,7 @@ RUN apk add --no-cache curl && \
     tar -xzf - docker/docker --strip-component=1 -C /usr/local/bin
 
 
-FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS base
+FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS base
 
 # fetched in a separate stage so that curl and its apk metadata stay out of the published image
 COPY --from=docker-cli /usr/local/bin/docker /usr/local/bin/docker
